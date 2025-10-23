@@ -1,0 +1,98 @@
+  @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #020617 0%, #000 80%);
+    font-family: 'Orbitron', sans-serif;
+    color: #03a411;
+    overflow: hidden;
+  }
+
+.console-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  background: var(--container-bg, #00000099);
+  border: 3px solid var(--border-color, #03a411);
+  border-radius: 12px;
+  box-shadow: 0 0 25px var(--glow-color, #03a411);
+  padding: 2rem;
+  text-align: center;
+  width: 750px;
+  height: 250px;
+  position: relative;
+  animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+  from { box-shadow: 0 0 10px var(--glow-color, #03a411); }
+  to { box-shadow: 0 0 100px var(--glow-color, #000000); }
+}
+
+h1 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  color: var(--text-color, #03a411);
+}
+
+
+  input {
+    width: 100%;
+    padding: 0.6rem;
+    background: #001b1a;
+    border: 1px solid #03a411;
+    border-radius: 8px;
+    color: #03a411;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    text-align: center;
+    outline: none;
+  }
+
+  input:focus {
+    box-shadow: 0 0 10px #03a411;
+  }
+
+  button {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 0.7rem;
+    background: #03a411;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #02a818;
+    color: white;
+  }
+
+  .glow {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    border: 2px dashed #00ff1a69;
+    border-radius: 16px;
+    animation: rotate 10s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
